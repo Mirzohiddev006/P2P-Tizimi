@@ -5,17 +5,12 @@
     "useDefineForClassFields": true,
     "lib": ["ES2022", "ES2015", "ES2015.Iterable", "DOM", "DOM.Iterable"],
     "module": "ESNext",
-    "skipLibCheck": true,  
-    "allowImportingTsExtensions": true,
-    "noEmit": true,
-
+    "skipLibCheck": true,
 
     /* Bundler mode */
     "moduleResolution": "bundler",
-    "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
-    "noEmit": false,
     "outDir": "dist",
     "jsx": "react-jsx",
 
